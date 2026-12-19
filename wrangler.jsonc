@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "seven-homes-db",
-      "database_id": "PUT-DATABASE-ID-HERE",
+      "database_id": "39702440-d1c9-435d-94ea-2f02de5ea97d",
       "migrations_dir": "migrations"
     }
   ]
